@@ -74,6 +74,10 @@ function build() {
       replyUrl: rawRecordOrigin.replace('/main/', '/' + target.branch + '/') + '/' + slug + '/reply.txt',
     }
   })
+  // Newest model first: by release date, latest first, then by slug. Pieces without a date go last.
+  // Sorted after the field scores, so the order never changes a score.
+  details.sort((a, b) => (b.scores.releaseDate ?? '').localeCompare(a.scores.releaseDate ?? '') ||
+    a.slug.localeCompare(b.slug))
 
   const pieces = details.map(({ slug, metadata, analysis, scores }) => ({
     slug,
