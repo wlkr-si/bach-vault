@@ -45,6 +45,7 @@ add('nemotron-3.5-lightning','NVIDIA','https://build.nvidia.com/nvidia/nemotron-
 // Each is the day the lab first announced the model, from the lab's own page.
 export const releases = {
   'deepseek-v4.1-flash': ['2026-10-17', 'https://api-docs.deepseek.com/news/news261017'],
+  'ergo-1.0': ['2026-12-01', 'https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates'],
   'gemini-3.8-flash': ['2026-09-02', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/'],
   'gemini-4-carbon': ['2026-10-28', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/'],
   'gemini-4-hydrogen': ['2026-11-12', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/'],
