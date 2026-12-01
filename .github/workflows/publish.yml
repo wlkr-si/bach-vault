@@ -2,8 +2,8 @@ name: Publish Vault index
 on:
   push:
     branches: [main, 'workshop-staging-*']
-    # The score inputs shape the published dataset, so a correction to them republishes it.
-    paths: [manifest.json, withdrawn.json, 'bench/scores/**']
+    # The score inputs and the build shape the published dataset, so a change to them republishes it.
+    paths: [manifest.json, withdrawn.json, 'bench/scores/**', scripts/build.ts]
 
 permissions:
   contents: read
