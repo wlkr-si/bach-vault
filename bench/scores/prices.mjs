@@ -63,6 +63,7 @@ export const releases = {
   'mimo-v2.6-flash': ['2026-09-22', 'https://siliconangle.com/2026/09/22/xiaomi-introduces-mimo-v2-6-series-open-source-ai-model-family/'],
   'mimo-v2.6-pro': ['2026-09-22', 'https://siliconangle.com/2026/09/22/xiaomi-introduces-mimo-v2-6-series-open-source-ai-model-family/'],
   'minimax-m3.1-flash': ['2026-10-19', 'https://minimax.io/blog/minimax-m31f'],
+  'minimax-m4': ['2026-12-03', 'https://cryptobriefing.com/minimax-rolls-out-m4-model/'],
   'mistral-large-4': ['2026-10-06', 'https://mistral.ai/news/mistral-large-4/'],
   'mistral-medium-3.5': ['2026-04-28', 'https://docs.mistral.ai/models/mistral-medium-3-5-26-04'],
   'muse-ember-1.0': ['2026-11-09', 'https://research.meta.ai/blog/muse-ember'],
