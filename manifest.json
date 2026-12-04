@@ -373,7 +373,14 @@
     "pieces/ergo-1.0/reply.txt": "21c8317ced30016ec345510af6bb1cc77d2278d7e2080c5cf8bf3a585b41e54d",
     "pieces/ergo-1.0/run.json": "cf9bdf93de8462ba30c99ad9542b3c2bc13aa16bdd6e4105d9a6a393d613d444",
     "pieces/ergo-1.0/signals.json": "ad3deb1c9fb1cd3b5723754a7f4ad5092748f003601035ef59bac5fd4cfcb327",
-    "pieces/ergo-1.0/timeline.json": "b5e1c553068394e0165fc0e206599e30283d316642215cf3ad7777868a7ccf72"
+    "pieces/ergo-1.0/timeline.json": "b5e1c553068394e0165fc0e206599e30283d316642215cf3ad7777868a7ccf72",
+    "pieces/minimax-m4/analysis.json": "b3246b7ef4f568910fb3faedbd22ea0c514dc26143be1d4aa80ffd13c359ad99",
+    "pieces/minimax-m4/meta.json": "f1eeb0251c1b9730d15383eb2d937bccd7f3a94ef12f7bed48a6372addbad115",
+    "pieces/minimax-m4/piece.js": "5fe1ec7e53073bcea8dd0423f3c690d30f0be249a929390c9a1fe071b74cb0d9",
+    "pieces/minimax-m4/reply.txt": "405a80402803d83b2ce7642b26c1f00857ebda43783a1efdeb4736bd18c59ec7",
+    "pieces/minimax-m4/run.json": "221039c3d16ec9ad5cf64248ea5fcdb612cd8654ca5c3635c3097f93dedf6bbc",
+    "pieces/minimax-m4/signals.json": "e206e6a59d2067323a8c4612d902fca8546a9f3e5df96f0c48b74e4df4da1419",
+    "pieces/minimax-m4/timeline.json": "38d4dec003040004bf589512d423615a342f085cecc9cfc1f08d8446c79911be"
   },
   "media": {
     "pieces/claude-fable-5-2/clip.mp4": {
@@ -1079,6 +1086,18 @@
     "pieces/ergo-1.0/poster.jpg": {
       "sha256": "fe190cb1efbf6f41856aa6c0ca9f73d2fe3fbeb2562507ddab3d11e1ce9d7d9d",
       "size": 31816,
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/minimax-m4/clip.mp4": {
+      "sha256": "7127a3a7927bc5e530d93899c5b0f21f3cc1b0afa3360df3a110c78d3c00a63d",
+      "size": 4695476,
+      "contentType": "video/mp4",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/minimax-m4/poster.jpg": {
+      "sha256": "31205d150c0ec90ccbe2f56318285c0062379a97c017014fffec7d300f90a7ec",
+      "size": 65886,
       "contentType": "image/jpeg",
       "cacheControl": "public, max-age=31536000, immutable"
     }
