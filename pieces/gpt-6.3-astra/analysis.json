@@ -1,0 +1,18 @@
+{
+  "replyCharacters": 48384,
+  "moduleLines": 1547,
+  "moduleCharacters": 48384,
+  "drawingMethods": [
+    "2D canvas"
+  ],
+  "audioNodeCallSites": {
+    "BufferSource": 1
+  },
+  "integratedLoudnessLufs": -12.7,
+  "truePeakDbfs": -1,
+  "silentFraction": 0.06290973333333333,
+  "recordedVideoFrames": 429,
+  "distinctVideoFrames": 429,
+  "channelRange": 0,
+  "clipSeconds": 15
+}

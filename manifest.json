@@ -380,7 +380,14 @@
     "pieces/minimax-m4/reply.txt": "405a80402803d83b2ce7642b26c1f00857ebda43783a1efdeb4736bd18c59ec7",
     "pieces/minimax-m4/run.json": "221039c3d16ec9ad5cf64248ea5fcdb612cd8654ca5c3635c3097f93dedf6bbc",
     "pieces/minimax-m4/signals.json": "e206e6a59d2067323a8c4612d902fca8546a9f3e5df96f0c48b74e4df4da1419",
-    "pieces/minimax-m4/timeline.json": "38d4dec003040004bf589512d423615a342f085cecc9cfc1f08d8446c79911be"
+    "pieces/minimax-m4/timeline.json": "38d4dec003040004bf589512d423615a342f085cecc9cfc1f08d8446c79911be",
+    "pieces/gpt-6.3-astra/analysis.json": "6454631be7423893febcd4009e702922c1e15be072641924dc185986c80e14da",
+    "pieces/gpt-6.3-astra/meta.json": "16e0b5d2635d8e3b902963dc45c94f9492971c339b6c34ee77af03ad03abae07",
+    "pieces/gpt-6.3-astra/piece.js": "26079f99a146fbcfcc5e30fd5df2b083918cb7f76980354417e91b10f58f5985",
+    "pieces/gpt-6.3-astra/reply.txt": "26079f99a146fbcfcc5e30fd5df2b083918cb7f76980354417e91b10f58f5985",
+    "pieces/gpt-6.3-astra/run.json": "80ad1fd30ff771cd671bc8da59afade5c9c07f5ff3df388af7caab6f4bf6fb19",
+    "pieces/gpt-6.3-astra/signals.json": "6eec27ec60c1d5aeb7440671fc3429e9323cb355df81ad16ffd6857e41e97f2a",
+    "pieces/gpt-6.3-astra/timeline.json": "14a884bacc2d184e429b4270341d7027e01672b969ef102aefa7b839d37fc168"
   },
   "media": {
     "pieces/claude-fable-5-2/clip.mp4": {
@@ -1098,6 +1105,18 @@
     "pieces/minimax-m4/poster.jpg": {
       "sha256": "31205d150c0ec90ccbe2f56318285c0062379a97c017014fffec7d300f90a7ec",
       "size": 65886,
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/gpt-6.3-astra/clip.mp4": {
+      "sha256": "7d58358a6dd23249ba44e7d0a88d4f66b3955c834c123c6b9045b186c663bc6b",
+      "size": 14359186,
+      "contentType": "video/mp4",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/gpt-6.3-astra/poster.jpg": {
+      "sha256": "e9ca9f3acf061ea1db5bc05efaf2a9b56d3bb06167ba444fa42781e88d48a047",
+      "size": 79389,
       "contentType": "image/jpeg",
       "cacheControl": "public, max-age=31536000, immutable"
     }
