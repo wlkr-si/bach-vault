@@ -4,6 +4,7 @@ const anthNews = 'https://www.anthropic.com/news/models'
 const g56 = 'https://openai.com/index/gpt-5-6/'
 const g6 = 'https://openai.com/index/introducing-gpt-6-sol-and-luna/'
 const g62 = 'https://openai.com/index/introducing-gpt-6-2-astra-sol/'
+const g63 = 'https://openai.com/index/introducing-gpt-6-3-astra/'
 export const prices = {}
 function add(id, lab, source, rates, releaseDate = null, releaseSource = null) {
   const [input = null, output = null, cachedRead = null, cachedWrite = null] = rates
@@ -24,7 +25,9 @@ for (const [id, input, output, read, date, release] of [
   ['6.1-sol',2,10,.1,'2026-09-29','https://openai.com/index/introducing-gpt-6-1-sol/'],
   ['6.1-terra',1,5,.05,'2026-10-26','https://openai.com/index/introducing-gpt-6-1-terra/'],
   ['6.2-astra',8,40,.4,'2026-11-17',g62], ['6.2-sol',2,10,.1,'2026-11-17',g62],
+  ['6.3-astra',8,40,.4,'2026-12-11',g63],
 ]) add('gpt-'+id,'OpenAI',id === '5.6-sol' ? g56 : id.startsWith('5.6') ? 'https://developers.openai.com/api/docs/models/gpt-'+id : openai,[input,output,read,input*1.25],date,release)
+prices['gpt-6.3-astra'].readDate = '2026-12-11'
 add('composer-2.5','Cursor','https://cursor.com/docs/models/cursor-composer-2-5',[.5,2.5,.2],'2026-05-18','https://cursor.com/changelog/composer-2-5')
 add('grok-4.6','xAI','https://docs.x.ai/developers/pricing',[2,6,.5],'2026-08-12','https://x.ai/news/grok-4-6')
 
