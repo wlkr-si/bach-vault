@@ -53,6 +53,7 @@ export const releases = {
   'gemini-4-carbon': ['2026-10-28', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/'],
   'gemini-4-hydrogen': ['2026-11-12', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/'],
   'gemini-4-neon': ['2026-11-18', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/'],
+  'gemini-helium': ['2026-12-18', 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/'],
   'gemma-4-31b': ['2026-04-02', 'https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/'],
   'glm-5.3-flash': ['2026-08-26', 'https://cryptobriefing.com/zhipu-glm-53-flash-chinese-ai-chips/'],
   'gpt-5.3-codex': ['2026-02-05', 'https://openai.com/index/introducing-gpt-5-3-codex/'],
