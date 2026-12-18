@@ -1,0 +1,27 @@
+{
+  "replyCharacters": 65567,
+  "moduleLines": 1633,
+  "moduleCharacters": 65557,
+  "drawingMethods": [
+    "2D canvas"
+  ],
+  "audioNodeCallSites": {
+    "Gain": 33,
+    "Convolver": 1,
+    "Delay": 2,
+    "BiquadFilter": 12,
+    "StereoPanner": 4,
+    "WaveShaper": 1,
+    "DynamicsCompressor": 2,
+    "Analyser": 1,
+    "Oscillator": 13,
+    "BufferSource": 4
+  },
+  "integratedLoudnessLufs": -16,
+  "truePeakDbfs": -1.4,
+  "silentFraction": 0.03154427048634244,
+  "recordedVideoFrames": 450,
+  "distinctVideoFrames": 450,
+  "channelRange": 0,
+  "clipSeconds": 15.01
+}

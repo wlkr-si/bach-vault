@@ -1,0 +1,58 @@
+{
+  "wallSeconds": {
+    "value": 209.57135445800003,
+    "source": "tool-result"
+  },
+  "toolReportedDurationSeconds": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "inputTokens": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "outputTokens": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "reasoningTokens": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "cachedReadTokens": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "cachedWriteTokens": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "reportedCostUsd": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "reportedModelId": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "requestedModelId": {
+    "value": "gemini-helium",
+    "source": "tool-result"
+  },
+  "tool": {
+    "value": "agy",
+    "source": "tool-result"
+  },
+  "toolVersion": {
+    "value": "1.6.0",
+    "source": "tool-result"
+  },
+  "effort": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "effortSetting": {
+    "value": "gemini-helium-high",
+    "source": "tool-result"
+  }
+}
