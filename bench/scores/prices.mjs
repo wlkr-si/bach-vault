@@ -1,6 +1,7 @@
 const claude = 'https://platform.claude.com/docs/en/about-claude/pricing'
 const openai = 'https://developers.openai.com/api/docs/pricing'
 const anthNews = 'https://www.anthropic.com/news/models'
+const c56 = 'https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6'
 const g56 = 'https://openai.com/index/gpt-5-6/'
 const g6 = 'https://openai.com/index/introducing-gpt-6-sol-and-luna/'
 const g62 = 'https://openai.com/index/introducing-gpt-6-2-astra-sol/'
@@ -16,8 +17,10 @@ for (const [id, input, output, date] of [
   ['fable-5-2',8,40,'2026-11-09'], ['haiku-5-5',.1,.5,'2026-10-07'],
   ['opus-4-8',5,25,'2026-05-28'], ['opus-5-5',4,20,'2026-09-22'],
   ['sonnet-4-6',3,15,'2026-02-17'], ['sonnet-5-5',2,10,'2026-09-28'],
-]) add('claude-'+id,'Anthropic',claude,[input,output,({'fable-5-2':.2,'opus-5-5':.2,'sonnet-5-5':.1})[id] ?? input/10,input*1.25],date,
-  id === 'sonnet-4-6' ? 'https://www.anthropic.com/news/claude-sonnet-4-6' : anthNews)
+  ['opus-5-6',4,20,'2026-12-21'], ['sonnet-5-6',2,10,'2026-12-21'],
+]) add('claude-'+id,'Anthropic',claude,[input,output,({'fable-5-2':.2,'opus-5-5':.2,'sonnet-5-5':.1,'opus-5-6':.2,'sonnet-5-6':.1})[id] ?? input/10,input*1.25],date,
+  id === 'sonnet-4-6' ? 'https://www.anthropic.com/news/claude-sonnet-4-6' : id.endsWith('-5-6') ? c56 : anthNews)
+for (const id of ['claude-opus-5-6', 'claude-sonnet-5-6']) prices[id].readDate = '2026-12-21'
 for (const [id, input, output, read, date, release] of [
   ['5.6-sol',5,30,.5,'2026-07-09',g56], ['5.6-terra',2,12,.2,'2026-07-09',g56], ['5.6-luna',.2,1.2,.02,'2026-07-09',g56],
   ['6-astra',10,50,1,'2026-09-03','https://openai.com/index/gpt-6-astra/'],
