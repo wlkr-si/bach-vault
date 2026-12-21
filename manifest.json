@@ -394,7 +394,14 @@
     "pieces/gemini-helium/reply.txt": "96ba4bf0118ec25ddb9d1d20d7c83f4a0f6474cabf22002887ce96255c9e7918",
     "pieces/gemini-helium/run.json": "d3c0be0ed1765075de9100f208b726da31ad32a32f9ecff06f71016f81568d3b",
     "pieces/gemini-helium/signals.json": "407d9d48cb1639f235b7acdf18df8bf64a911b2ad6593d10165a6f185122cac8",
-    "pieces/gemini-helium/timeline.json": "1303aa335ac9df55490f26e0a9b6bd3c857d6d3947400c658d6b2d6a8f5fb85e"
+    "pieces/gemini-helium/timeline.json": "1303aa335ac9df55490f26e0a9b6bd3c857d6d3947400c658d6b2d6a8f5fb85e",
+    "pieces/claude-sonnet-5-6/analysis.json": "6517dcb6997a2bde9be715044ae873016bb2b58b9f7298f671c20593d073f00f",
+    "pieces/claude-sonnet-5-6/meta.json": "8208be60e3a7250fe1f567aebe02e9f32693acc5a0b46f24ca3a1822f84fcbc9",
+    "pieces/claude-sonnet-5-6/piece.js": "c236d47e1c50014b17cdc4caeea73430537d007448ccda7dbfde52b903308ce1",
+    "pieces/claude-sonnet-5-6/reply.txt": "04c9cd000e0b0c9329ad4643e0c3be9b7ce1a793fd80fa64444b9c2a18aeb4f6",
+    "pieces/claude-sonnet-5-6/run.json": "8d2dcb56851baa790faf8691e09db98514fd7c03c0d3e675ff1db64e1e57dc68",
+    "pieces/claude-sonnet-5-6/signals.json": "e6151de2cb7099f91aaa3760b12c4217ddc5fae23f0457ef51e399cfd45a28b9",
+    "pieces/claude-sonnet-5-6/timeline.json": "45586e025ebc26f70a52b2f3a80e17cb93402b4dfc327af0e57de992f9936694"
   },
   "media": {
     "pieces/claude-fable-5-2/clip.mp4": {
@@ -1136,6 +1143,18 @@
     "pieces/gemini-helium/poster.jpg": {
       "sha256": "d5dd516a6ca29e1572d3d2adca68465f7cc1cf79a44a24d31310c87213c73e7d",
       "size": 53875,
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/claude-sonnet-5-6/clip.mp4": {
+      "sha256": "33579a9b5b014f2661d51910a3237691884f1049c75123c5c14b8d0f395ca34b",
+      "size": 4354103,
+      "contentType": "video/mp4",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/claude-sonnet-5-6/poster.jpg": {
+      "sha256": "1ab7865df1cb7203af1a032d77e024c41421252efff9337a24dfa82884575cac",
+      "size": 46798,
       "contentType": "image/jpeg",
       "cacheControl": "public, max-age=31536000, immutable"
     }
