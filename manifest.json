@@ -401,7 +401,14 @@
     "pieces/claude-sonnet-5-6/reply.txt": "04c9cd000e0b0c9329ad4643e0c3be9b7ce1a793fd80fa64444b9c2a18aeb4f6",
     "pieces/claude-sonnet-5-6/run.json": "8d2dcb56851baa790faf8691e09db98514fd7c03c0d3e675ff1db64e1e57dc68",
     "pieces/claude-sonnet-5-6/signals.json": "e6151de2cb7099f91aaa3760b12c4217ddc5fae23f0457ef51e399cfd45a28b9",
-    "pieces/claude-sonnet-5-6/timeline.json": "45586e025ebc26f70a52b2f3a80e17cb93402b4dfc327af0e57de992f9936694"
+    "pieces/claude-sonnet-5-6/timeline.json": "45586e025ebc26f70a52b2f3a80e17cb93402b4dfc327af0e57de992f9936694",
+    "pieces/claude-opus-5-6/analysis.json": "08d762db7edee602b3fc939c2143c08a4aa5bbb2d3e743b57047be4bc1bb074f",
+    "pieces/claude-opus-5-6/meta.json": "38d5af6f70dc0093261ad77ab93452199d449176292de3029b750618e32812d0",
+    "pieces/claude-opus-5-6/piece.js": "d06a52ef05dd931406851d3ce877a561a3790e3c5e550657d6135a60fefcd7aa",
+    "pieces/claude-opus-5-6/reply.txt": "da9220a080455d579af1410429993a4ef9faf3067f4c3c45a2e70402f5f94d52",
+    "pieces/claude-opus-5-6/run.json": "f79a1d1fc322c903fcd985eae1adccc32ba27f2e27cce1429aaf29c7064cb84f",
+    "pieces/claude-opus-5-6/signals.json": "03caf0324f0be8b48ba3642cacf406409944f2ee160ace628237488a4ca4e3f1",
+    "pieces/claude-opus-5-6/timeline.json": "089108268fd9a0f7a17354f8d37c8296af5ee9ecf847d22aa53a6e2cd713e024"
   },
   "media": {
     "pieces/claude-fable-5-2/clip.mp4": {
@@ -1155,6 +1162,18 @@
     "pieces/claude-sonnet-5-6/poster.jpg": {
       "sha256": "1ab7865df1cb7203af1a032d77e024c41421252efff9337a24dfa82884575cac",
       "size": 46798,
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/claude-opus-5-6/clip.mp4": {
+      "sha256": "28ba6f8d4299b05c30f540dcaa45b0071977cd2c6d1a8e971255f7e2c12b982a",
+      "size": 10724191,
+      "contentType": "video/mp4",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    "pieces/claude-opus-5-6/poster.jpg": {
+      "sha256": "ecb3698f03a2d9a784630eb1588433baa016405b2775be768153dff6120aa857",
+      "size": 46965,
       "contentType": "image/jpeg",
       "cacheControl": "public, max-age=31536000, immutable"
     }
