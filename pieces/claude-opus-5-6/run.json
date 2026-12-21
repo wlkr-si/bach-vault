@@ -1,0 +1,58 @@
+{
+  "wallSeconds": {
+    "value": 374.607272542,
+    "source": "tool-result"
+  },
+  "toolReportedDurationSeconds": {
+    "value": 374.282,
+    "source": "tool-result"
+  },
+  "inputTokens": {
+    "value": 2,
+    "source": "tool-result"
+  },
+  "outputTokens": {
+    "value": 44379,
+    "source": "tool-result"
+  },
+  "reasoningTokens": {
+    "value": 25631,
+    "source": "tool-result"
+  },
+  "cachedReadTokens": {
+    "value": 0,
+    "source": "tool-result"
+  },
+  "cachedWriteTokens": {
+    "value": 890,
+    "source": "tool-result"
+  },
+  "reportedCostUsd": {
+    "value": 0.8947080000000001,
+    "source": "tool-result"
+  },
+  "reportedModelId": {
+    "value": "claude-opus-5-6",
+    "source": "tool-result"
+  },
+  "requestedModelId": {
+    "value": "claude-opus-5-6",
+    "source": "tool-result"
+  },
+  "tool": {
+    "value": "claude",
+    "source": "tool-result"
+  },
+  "toolVersion": {
+    "value": "2.1.354 (Claude Code)",
+    "source": "tool-result"
+  },
+  "effort": {
+    "value": null,
+    "source": "tool-result"
+  },
+  "effortSetting": {
+    "value": "high",
+    "source": "tool-result"
+  }
+}
