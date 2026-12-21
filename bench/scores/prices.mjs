@@ -47,6 +47,11 @@ add('mimo-v2.6-pro','Xiaomi','https://mimo.mi.com/docs/price',[.435,.87,.0036])
 add('muse-spark-1.3-contributor','Meta','https://dev.meta.ai/docs/pricing-rate-limits',[.1,.2,.002])
 add('nemotron-3.5-lightning','NVIDIA','https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard',[],'2026-08-11','https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard')
 
+export const costs = {
+  'claude-opus-5-6': .894708,
+  'claude-sonnet-5-6': .37588,
+}
+
 // Release dates for Pieces whose run was not priced from the table above.
 // Each is the day the lab first announced the model, from the lab's own page.
 export const releases = {

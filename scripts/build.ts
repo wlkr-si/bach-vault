@@ -3,7 +3,7 @@ import { isDeepStrictEqual } from 'node:util'
 import { mkdirSync, readdirSync, writeFileSync } from 'node:fs'
 import { addBalance, titleWords } from '../bench/scores/balance.mjs'
 import { fieldScores } from '../bench/scores/field.mjs'
-import { prices, releases } from '../bench/scores/prices.mjs'
+import { costs, prices, releases } from '../bench/scores/prices.mjs'
 import { json, mediaKey, publicOrigin, rawRecordOrigin, readJson, recordOrigin, sha256, vaultTarget } from './vault.ts'
 import type {
   Analysis, Features, FieldScores, Measurements, Metadata, Signals, Timeline, VaultDetail, VaultEntry, VaultIndex,
@@ -37,7 +37,8 @@ function readRecord(slug: string) {
     measurements: readJson<Measurements>(path + '/run.json'),
     analysis: readJson<Analysis>(path + '/analysis.json'),
     timeline: readJson<Timeline>(path + '/timeline.json'),
-    scores: { ...fixed, ...(release && { releaseDate: release[0], releaseSource: release[1] }) } as
+    scores: { ...fixed, ...(slug in costs && { costUsd: costs[slug], costReason: null }),
+      ...(release && { releaseDate: release[0], releaseSource: release[1] }) } as
       Signals['measurements'] & Partial<FieldScores>,
     features: { ...measurement.features, words: new Set(titleWords(fixed.title)) },
   }
