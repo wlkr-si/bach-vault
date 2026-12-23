@@ -1,7 +1,5 @@
 # Bach Vault
 
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-
 The permanent record of every Piece published by [Bach Bench](https://bach.wlkr.si).
 It holds the original modules and final replies, measured data, the fixed
 [Instruction](bench/instruction.md) and the original [recorder](bench/record.mjs).
